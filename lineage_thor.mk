@@ -10,7 +10,8 @@ $(call inherit-product, device/amazon/thor/device.mk)
 
 PRODUCT_DEVICE := thor
 PRODUCT_NAME := lineage_thor
-PRODUCT_BRAND := Amazon
+PRODUCT_BRAND := Mjolnir
 PRODUCT_MODEL := Kindle Fire HDX 7
 PRODUCT_MANUFACTURER := Amazon
 PRODUCT_RELEASE_NAME := KFTHWI
+

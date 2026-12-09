@@ -16,3 +16,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     hwui.render_dirty_regions=false \
     ro.qcom.ad=1 \
     ro.usb.pid=000c
+
+# Mjolnir 3D Easter Egg
+PRODUCT_PACKAGES += MjolnirEgg
